@@ -21,10 +21,15 @@ See [Shortcodes syntax](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-s
 Parse a string by calling each callback for all found shortcodes.
 
 * **content** (string) The string to parse.
+* **tag** (string|string[], optional) Parse only some shortcodes. 
 * _Will return the string after parsing all known shortcodes._
 
 ```php
+// parse all shortcodes
 $content = $codes->do_shortcode($content);
+
+// parse only [b] and [i]
+$content = $codes->do_shortcode($content, array('b', 'i'));
 ```
 
 ### remove_shortcode

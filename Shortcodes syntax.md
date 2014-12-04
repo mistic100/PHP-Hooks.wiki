@@ -30,6 +30,6 @@ Any form of tags accept attributes in two forms:
 
 Attributes names can only contain letters A-Z (lower and upper case), numbers 0-9, underscores _ and hyphens -.
 
-Attributes value can be quoted or double-quote if needed (required if containing spaces).
+Attributes value can be quoted or double-quoted if needed (required if containing spaces).
 
 Read [Shortcodes callback](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-callback) to know how to use attributes in the shortcode callback.

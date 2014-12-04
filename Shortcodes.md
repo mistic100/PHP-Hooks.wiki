@@ -9,12 +9,6 @@ include_once('Shortcodes.class.php');
 $code = new Shortcodes();
 ```
 
-Optionally you can provide an instance of `Hooks` to enable various actions and filters (TODO: doc page).
-
-```php
-$code = new Shortcodes($hooks);
-```
-
 In the main app parse content where shortcodes are allowed.
 
 ```php

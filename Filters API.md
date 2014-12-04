@@ -35,8 +35,8 @@ Same as **apply_filters** but take an array of parameters (main value + addition
 
 ```php
 // Execute all filters attached to "filter_name", with some parameters
-$params = array('foo', 4, false);
-$new _var = $hooks->apply_filters_ref_array('filter_name', $var, $params);
+$params = array($var, 'foo', 4, false);
+$new _var = $hooks->apply_filters_ref_array('filter_name', $params);
 ```
 
 ### remove_filter

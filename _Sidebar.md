@@ -4,3 +4,4 @@
 * [Shortcodes](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes)
   * [Shortcodes API](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-API)
   * [Shortcodes syntax](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-syntax)
+  * [Shortcodes callback](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-callback)
