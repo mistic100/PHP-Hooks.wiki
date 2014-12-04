@@ -4,6 +4,8 @@
 
 The `Hooks` class exposes all methods of the actions and filters system.
 
+Actions are used to identify specific locations of the app (eg: `begin_page`, `before_render`) and filters are used to modify app variables (eg: `render_name`, `can_register`).
+
 Start by including the class file and instantiate the hooks manager:
 
 ```php
@@ -32,6 +34,13 @@ function append_this_to_name($name) {
    return 'Hello ' . $name;
 }
 ```
+
+## Parameters
+
+For both actions and filters you can provide additional parameters that will be transmitted to each callback.
+
+The only required parameter is the value on which filters are applied, which MUST be returned by each filter callback.
+
 
 ***
 
