@@ -1,5 +1,3 @@
-# Actions hooks
-
 Go back: [Hooks](https://github.com/mistic100/PHP-Hooks/wiki/Hooks)
 
 ## Methods
@@ -92,10 +90,3 @@ Retrieve the number of times an action has been fired.
 // returns how many times do_action has been called for "action_name"
 $hooks->did_action('action_name');
 ```
-
-
-***
-
-**Continue Reading :**
-
-* [Filters hooks](https://github.com/mistic100/PHP-Hooks/wiki/Filters-hooks)

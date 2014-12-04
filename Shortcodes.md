@@ -30,3 +30,16 @@ function BBCode_bold($params, $content) {
   return '<b>' . $content . '</b>';
 }
 ```
+
+## Names conflict
+
+A shortcode can't be parsed by two different functions. If the shortcode name is already used when calling `Shortcodes::add_shortcode`, the new function will replace the old one.
+
+
+***
+
+**Continue Reading :**
+
+* [Shortcodes API](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-API)
+* [Shortcodes syntax](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-syntax)
+* [Shortcodes callback](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-callback)

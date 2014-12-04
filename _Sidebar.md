@@ -1,4 +1,6 @@
 * [Hooks](https://github.com/mistic100/PHP-Hooks/wiki/Hooks)
-  * [Actions hooks](https://github.com/mistic100/PHP-Hooks/wiki/Actions-hooks)
-  * [Filters hooks](https://github.com/mistic100/PHP-Hooks/wiki/Filters-hooks)
+  * [Actions API](https://github.com/mistic100/PHP-Hooks/wiki/Actions-API)
+  * [Filters API](https://github.com/mistic100/PHP-Hooks/wiki/Filters-API)
 * [Shortcodes](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes)
+  * [Shortcodes API](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-API)
+  * [Shortcodes syntax](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-syntax)

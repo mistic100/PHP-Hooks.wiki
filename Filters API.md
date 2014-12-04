@@ -1,5 +1,3 @@
-# Filters hooks
-
 Go back: [Hooks](https://github.com/mistic100/PHP-Hooks/wiki/Hooks)
 
 ## Methods
@@ -93,9 +91,3 @@ Check is a filter is currently being processed.
 // returns if "filter_name" is currently in the filter chain
 $hooks->doing_filter('filter_name');
 ```
-
-***
-
-**Continue Reading :**
-
-* [Actions hooks](https://github.com/mistic100/PHP-Hooks/wiki/Actions-hooks)

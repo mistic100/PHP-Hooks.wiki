@@ -1,5 +1,3 @@
-# Hooks
-
 ## Quick start
 
 The `Hooks` class exposes all methods of the actions and filters system.
@@ -41,10 +39,14 @@ For both actions and filters you can provide additional parameters that will be 
 
 The only required parameter is the value on which filters are applied, which MUST be returned by each filter callback.
 
+## Names conflicts
+
+Actions and filters are stored at the same place by the `Hooks` class. Hence you have to be careful to not use the same name for an action and a filter.
+
 
 ***
 
 **Continue Reading :**
 
-* [Actions hooks](https://github.com/mistic100/PHP-Hooks/wiki/Actions-hooks)
-* [Filters hooks](https://github.com/mistic100/PHP-Hooks/wiki/Filters-hooks)
+* [Actions API](https://github.com/mistic100/PHP-Hooks/wiki/Actions-API)
+* [Filters API](https://github.com/mistic100/PHP-Hooks/wiki/Filters-API)
