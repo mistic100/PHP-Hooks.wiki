@@ -28,7 +28,7 @@ Execute functions hooked on a specific action hook.
 
 ```php
 // Execute all callbacks attached to "action_name", with some parameters
-$hooks->do_action("action_name", 'foo', 4, false);
+$hooks->do_action('action_name', 'foo', 4, false);
 ```
 
 ### do_action_ref_array
@@ -37,7 +37,7 @@ Same as **do_action** but takes an array of additional arguments.
 ```php
 // Execute all callbacks attached to "action_name", with some parameters
 $params = array('foo', 4, false);
-$hooks->do_action("action_name", $params);
+$hooks->do_action_ref_array('action_name', $params);
 ```
 
 ### remove_action
@@ -50,7 +50,21 @@ Removes a function from a specified action hook.
 
 ```php
 // remove the callback previously attached to "action_name"
-$hooks->add_action('action_name', array('MyClass', 'my_method'), Hooks::PRIORITY_NEUTRAL);
+$hooks->remove_action('action_name', array('MyClass', 'my_method'), Hooks::PRIORITY_NEUTRAL);
+```
+
+### remove_all_actions
+Removes all functions attached to an action hook, optionally for a particular priority.
+
+* **tag** (string). The action hook to which the functions to be removed are hooked.
+* **priority** (int, optional).
+
+```php
+// remove all callbacks attached to "action_name"
+$hooks->remove_all_actions('action_name');
+
+// remove all callbacks of priority 50 attached to "action_name"
+$hooks->remove_all_actions('action_name', Hooks::PRIORITY_NEUTRAL);
 ```
 
 ### has_action
