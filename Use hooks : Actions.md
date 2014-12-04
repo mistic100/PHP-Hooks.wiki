@@ -1,5 +1,7 @@
 # Actions
 
+[Go back: Use hooks](https://github.com/mistic100/PHP-Hooks/wiki/Use-hooks)
+
 ## Methods
 
 ### add_action
