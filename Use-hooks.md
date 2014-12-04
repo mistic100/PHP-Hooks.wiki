@@ -34,4 +34,5 @@ function append_this_to_name($name) {
 ***
 
 **Continue Reading :**
-[Use hooks : Actions](Use-hooks-:-Actions)
+
+* [Use hooks : Actions](https://github.com/mistic100/PHP-Hooks/wiki/Use-hooks-:-Actions)
