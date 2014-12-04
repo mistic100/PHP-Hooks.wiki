@@ -1,4 +1,6 @@
-# Quick start
+# Hooks
+
+## Quick start
 
 The `Hooks` class exposes all methods of the actions and filters system.
 
@@ -35,4 +37,5 @@ function append_this_to_name($name) {
 
 **Continue Reading :**
 
-* [Use hooks : Actions](https://github.com/mistic100/PHP-Hooks/wiki/Use-hooks-:-Actions)
+* [Actions hooks](https://github.com/mistic100/PHP-Hooks/wiki/Actions-hooks)
+* [Filters hooks](https://github.com/mistic100/PHP-Hooks/wiki/Filters-hooks)
