@@ -5,14 +5,16 @@ Go back: [Shortcodes](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes)
 ### add_shortcode
 Hooks a function or method to a specific shortcode. If a function is already hooked to this shortcode, **it will be replaced**.
 
-* **tag** (string). Shortcode tag to be searched in content.
+You can provide multiple tags which will be parsed with the same function.
+
+* **tag** (string|string[]). Shortcode tag to be searched in content.
 * **function** (Callable). Hook to run when shortcode is found.
 * **include_path** (string, optional). File to include before executing the callback.
 
 ```php
-// declare a shortcode "b" which will be parsed by the static method "bold" in the class "BBCode"
+// declare two shortcodes "b" and "bold" which will be parsed by the static method "bold" in the class "BBCode"
 // the class file is loaded on demand by PHP Hooks
-$codes->add_shortcode('b', array('BBCode', 'bold'), 'include/BBCode.class.php');
+$codes->add_shortcode(array('b', 'bold'), array('BBCode', 'bold'), 'include/BBCode.class.php');
 ```
 
 See [Shortcodes syntax](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-syntax) and [Shortcodes callback](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-callback) for details.
