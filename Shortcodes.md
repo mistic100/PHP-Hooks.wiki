@@ -5,8 +5,9 @@ The `Shortcodes` class exposes all methodes of the shortcodes system.
 Start by including the class file and instantiate the shortcodes manager:
 
 ```php
-include_once('Shortcodes.class.php');
-$code = new Shortcodes();
+use \Hooks\Shortcodes;
+
+$codes = new Shortcodes();
 ```
 
 In the main app parse content where shortcodes are allowed.

@@ -7,7 +7,8 @@ Actions are used to identify specific locations of the app (eg: `begin_page`, `b
 Start by including the class file and instantiate the hooks manager:
 
 ```php
-include_once('Hooks.class.php');
+use \Hooks\Hooks;
+
 $hooks = new Hooks();
 ```
 
