@@ -44,6 +44,18 @@ The only required parameter is the value on which filters are applied, which MUS
 
 Actions and filters are stored at the same place by the `Hooks` class. Hence you have to be careful to not use the same name for an action and a filter.
 
+## Loops detection
+
+The Hooks class embed a loop detector which will throw an Exception if two or more handlers recursively call themselves with the same parameters.
+
+You can disable this behaviour with `detect_loops` option. (You will still be limited by the PHP maximum number of nested functions).
+
+```php
+$hooks = new Hooks(array(
+  'detect_loops' => false
+));
+```
+
 
 ***
 
