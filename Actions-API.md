@@ -90,3 +90,19 @@ Retrieve the number of times an action has been fired.
 // returns how many times do_action has been called for "action_name"
 $hooks->did_action('action_name');
 ```
+
+### disable_action / enable_action
+Disable and enable and action or a specific action callback without removing it.
+
+* **tag** (string). The name of the action hook.
+* **function** (Callable, optional). Specific callback to disable/enable.
+* **priority** (int, optional). Priority of the callback to disable/enable.
+* _Will return true if the action has been successfully disabled/enabled._
+
+```php
+// disable all handlers on "action_name"
+$hooks->disable_action('action_name');
+
+// enable a specific handler on "action_name"
+$hooks->enable_action('action_name', 'my_method');
+```
