@@ -91,3 +91,19 @@ Check is a filter is currently being processed.
 // returns if "filter_name" is currently in the filter chain
 $hooks->doing_filter('filter_name');
 ```
+
+### disable_filter / enable_filter
+Disable and enable a filter or a specific filter callback without removing it.
+
+* **tag** (string). The name of the filter hook.
+* **function** (Callable, optional). Specific callback to disable/enable.
+* **priority** (int, optional). Priority of the callback to disable/enable.
+* _Will return true if the action has been successfully disabled/enabled._
+
+```php
+// disable all filter on "filter_name"
+$hooks->disable_filter('filter_name');
+
+// enable a specific handler on "filter_name"
+$hooks->enable_filter('filter_name', 'my_method');
+```
