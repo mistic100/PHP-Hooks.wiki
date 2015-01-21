@@ -33,3 +33,16 @@ Attributes names can only contain letters A-Z (lower and upper case), numbers 0-
 Attributes value can be quoted or double-quoted if needed (required if containing spaces).
 
 Read [Shortcodes callback](https://github.com/mistic100/PHP-Hooks/wiki/Shortcodes-callback) to know how to use attributes in the shortcode callback.
+
+## Escaping
+
+If you want to disable the parsing of a tag, for example to create an help page with both parsed and unparsed tags, you double the brackets.
+
+```
+[[tag attr=foo]]
+```
+
+Will simply render to:
+```
+[tag attr=foo]
+```
